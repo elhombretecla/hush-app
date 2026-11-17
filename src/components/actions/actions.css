@@ -133,3 +133,18 @@
   color: var(--color-text-primary);
   box-shadow: var(--shadow-sm);
 }
+
+/* ---------- CopyCitationButton (code-only: State Default · Copied · Error) ---------- */
+.copy-citation .button__label { min-width: 6.5em; text-align: left; }
+.copy-citation.is-copied,
+.copy-citation.is-copied:hover {
+  background: var(--color-feedback-success-subtle);
+  border-color: transparent;
+  color: var(--color-feedback-success);
+}
+.copy-citation.is-error,
+.copy-citation.is-error:hover {
+  background: var(--color-feedback-error-subtle);
+  border-color: transparent;
+  color: var(--color-feedback-error);
+}
