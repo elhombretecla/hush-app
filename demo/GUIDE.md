@@ -1,5 +1,7 @@
 # Guía de la demo · Penpot ↔ código sincronizados
 
+*[English version](GUIDE.en.md)*
+
 Guía para hacer la demo paso a paso. Cada paso trae **qué haces tú**, el **prompt exacto** que pegas al agente
 (en inglés), **qué debe pasar** y una captura del ensayo del 30/11/2026, donde todo funcionó de principio a fin.
 

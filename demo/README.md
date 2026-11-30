@@ -3,7 +3,7 @@
 An AI agent connected to **this repo** and to **Penpot** at the same time keeps the HUSH design decisions in step in
 both directions. Storybook's **Penpot sync** page is the scoreboard.
 
-- **Step-by-step guide for the presenter (with the prompts and screenshots): [GUIDE.md](GUIDE.md)**
+- **Step-by-step guide for the presenter (with the prompts and screenshots): [English](GUIDE.en.md) · [Español](GUIDE.md)**
 - Agent rules and playbooks: [`/AGENTS.md`](../AGENTS.md) (`CLAUDE.md` imports it).
 - Prompts, one file per step: [`prompts/`](prompts/). Claude Code shortcuts: `/demo-preflight`, `/demo-reset`.
 - Reference data (High Contrast theme, already designed and contrast-checked): [`reference/`](reference/).
