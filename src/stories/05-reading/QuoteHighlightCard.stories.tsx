@@ -2,11 +2,11 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { QuoteHighlightCard } from "../../components/reading/QuoteHighlightCard";
 import { noop } from "../helpers";
 
-/**
- * A saved passage. Passing a note turns it into Type = With note.
- * Code-only for now: there is no QuoteHighlightCard in the Penpot UI Kit, so these stories carry `codeOnly`
- * (listed under "Code only" on the Penpot sync page) instead of a `penpot(...)` mapping.
- */
+// A saved passage. Passing a note turns it into Type = With note.
+// Code-only for now: there is no QuoteHighlightCard in the Penpot UI Kit, so these stories carry `codeOnly`
+// (listed under "Code only" on the Penpot sync page) instead of a `penpot(...)` mapping.
+// Keep these as // comments: a /** */ block right above `meta` makes Storybook inject a second
+// `parameters` key, which silently drops a penpot(...) mapping on the sync page.
 const CODE_ONLY = { codeOnly: "QuoteHighlightCard — A saved passage with its source (Type: Default · With note). Not in Penpot yet." };
 const meta: Meta<typeof QuoteHighlightCard> = {
   title: "05 · Reading Components/QuoteHighlightCard",

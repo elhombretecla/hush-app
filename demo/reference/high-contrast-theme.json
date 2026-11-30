@@ -352,7 +352,75 @@
     "basedOn": "Appearance / Night",
     "badge": "High Contrast",
     "caption": "True black, white & honey · text ≥ 7:1 (AAA)",
-    "image": "demo/reference/high-contrast-preview.png"
+    "image": "demo/reference/high-contrast-preview.png",
+    "bindings": {
+      "$note": "Duplicate 'Appearance / Night' and rebind these fills/strokes (layer name → palette token). Bind one shape per applyToken call batch and read back: some bindings drop silently when many are applied at once.",
+      "Appearance / High Contrast (card)": {
+        "fill": "palette.black",
+        "strokeColor": "palette.night.700"
+      },
+      "wordmark-text": {
+        "fill": "palette.white"
+      },
+      "theme-name (badge)": {
+        "fill": "palette.honey.200"
+      },
+      "badge text (was 'Night')": {
+        "fill": "palette.black",
+        "text": "High Contrast"
+      },
+      "reader-card": {
+        "fill": "palette.night.950",
+        "strokeColor": "palette.night.300"
+      },
+      "Fieldnotes · Essay": {
+        "fill": "palette.clay.200"
+      },
+      "title": {
+        "fill": "palette.white"
+      },
+      "Ellen Park · 5 min read": {
+        "fill": "palette.night.200"
+      },
+      "body": {
+        "fill": "palette.night.100"
+      },
+      "highlight": {
+        "fill": "palette.clay.900"
+      },
+      "highlighted": {
+        "fill": "palette.night.100"
+      },
+      "62% read / 2 min left": {
+        "fill": "palette.night.100"
+      },
+      "track": {
+        "fill": "palette.night.700"
+      },
+      "value": {
+        "fill": "palette.honey.200"
+      },
+      "primary": {
+        "fill": "palette.honey.200"
+      },
+      "Resume reading": {
+        "fill": "palette.black"
+      },
+      "secondary": {
+        "fill": "palette.black",
+        "strokeColor": "palette.white"
+      },
+      "Later": {
+        "fill": "palette.white"
+      },
+      "description": {
+        "fill": "palette.night.100",
+        "text": "True black, white & honey · text ≥ 7:1 (AAA)"
+      }
+    }
   },
-  "lede": "One set of semantic tokens, four appearances. Paper for the day, Night for the dark, Sepia for the long read, High Contrast for low vision and harsh light. Density is a second, independent axis."
+  "lede": "One set of semantic tokens, four appearances. Paper for the day, Night for the dark, Sepia for the long read, High Contrast for low vision and harsh light. Density is a second, independent axis.",
+  "themeOption": {
+    "$note": "UI Kit page 02 · Navigation: duplicate the two Night variant components (LibraryComponent.duplicate()), set Theme = High Contrast, rebind swatch fill → palette.black and sample fill → palette.white, label text 'High Contrast'. Then append an instance of Theme=High Contrast/Selected=False named 'option · High Contrast' to the ThemeSwitcher main."
+  }
 }

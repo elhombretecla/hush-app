@@ -221,7 +221,7 @@ function Report() {
           <section className="sync-section">
             <div className="sync-section__head">
               <h2 className="type-heading-3 sync-section__title">Code only</h2>
-              <span className="type-caption sync-section__count">Not in Penpot — conveniences built on Penpot components</span>
+              <span className="type-caption sync-section__count">Not in Penpot — built in code first, or conveniences on top of Penpot components</span>
             </div>
             <table className="sync-table">
               <colgroup>
