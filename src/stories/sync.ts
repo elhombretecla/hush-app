@@ -7,6 +7,7 @@ export const PENPOT_ONLY: Record<string, string> = {
   Skeleton: "The library is local, so lists render at once; the only wait (capturing a link) uses LoadingState.",
   Tooltip: "Icon buttons carry accessible labels instead of hover tooltips.",
   ErrorMessage: "Errors show inline (FormError) or as an error Toast; the app has no full-page error view yet.",
+  ReadingTimeBadge: "Designed in Penpot first (Size × Kind); not built in code yet.",
 };
 
 /** Variant differences worth knowing about between Penpot and code. */

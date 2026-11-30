@@ -1,0 +1,1 @@
+We need a High Contrast appearance for readers with low vision or in harsh light. Create it in Penpot: the tokens and the theme in Foundations, a preview card on the Themes page, and the new option in ThemeOption and ThemeSwitcher in the UI Kit.

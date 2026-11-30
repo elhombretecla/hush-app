@@ -173,7 +173,7 @@ function Report() {
         <div className="sync-stat">
           <span className="sync-stat__value">{r.codeOnly.length}</span>
           <span className="sync-stat__label">Code only</span>
-          <span className="sync-stat__hint">helpers on top of Penpot components</span>
+          <span className="sync-stat__hint">stories with no Penpot component</span>
         </div>
       </section>
       <div className="sync-coverage" aria-hidden="true">

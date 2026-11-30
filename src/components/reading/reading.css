@@ -287,3 +287,48 @@ a.reader-footer__url:hover { color: var(--color-text-accent); text-decoration: u
 .reader-footer__delete { margin-left: auto; color: var(--color-feedback-error); }
 .reader-footer__delete:hover { background: var(--color-feedback-error-subtle); }
 @media (max-width: 640px) { .reader-footer__delete { margin-left: 0; } }
+
+/* ---------- QuoteHighlightCard (Type: Default · With note) ---------- */
+.quote-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding: var(--space-20);
+  border: var(--border-width-hairline) solid var(--card-border);
+  border-radius: var(--card-radius);
+  background: var(--card-bg);
+  color: var(--color-text-primary);
+}
+.quote-card__head { display: flex; align-items: center; justify-content: space-between; }
+.quote-card__mark { flex: none; color: var(--color-icon-accent); }
+.quote-card__passage { display: flex; gap: var(--space-12); margin: 0; }
+/* Penpot highlight-rule: 3px wide (untokenized), honey accent, full radius. */
+.quote-card__rule { width: 3px; flex: none; border-radius: var(--radius-full); background: var(--color-accent-honey); }
+.quote-card__quote {
+  margin: 0;
+  font-family: var(--font-family-reading);
+  font-size: var(--font-size-body-lg);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--type-body-lg-line-height);
+  color: var(--color-reader-text);
+}
+.quote-card__note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-8);
+  padding: var(--space-12);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-muted);
+}
+.quote-card__note svg { flex: none; color: var(--color-icon-secondary); }
+.quote-card__note p {
+  margin: 0;
+  font-family: var(--type-body-sm-font-family);
+  font-size: var(--type-body-sm-font-size);
+  font-weight: var(--type-body-sm-font-weight);
+  line-height: var(--type-body-sm-line-height);
+  color: var(--color-text-secondary);
+}
+.quote-card__divider { width: 100%; height: var(--border-width-hairline); margin: 0; border: 0; background: var(--color-border-subtle); }
+.quote-card__foot { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); }
+.quote-card__actions { display: flex; flex: none; }

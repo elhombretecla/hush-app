@@ -578,6 +578,21 @@
           "boardId": "843924a2-43b6-804b-8008-f47f5b3504ec"
         },
         {
+          "name": "ReadingTimeBadge",
+          "boardId": "11d01286-56ea-80a8-8008-f59d481c62ba",
+          "variants": {
+            "Size": [
+              "Default",
+              "Compact"
+            ],
+            "Kind": [
+              "Reading",
+              "Listening",
+              "Watching"
+            ]
+          }
+        },
+        {
           "name": "TopicTag",
           "variants": {
             "State": [

@@ -1,0 +1,358 @@
+{
+  "$description": "Reference for the High Contrast appearance theme (demo step 3). Designed and contrast-checked before the demo, then removed from Penpot so the agent can rebuild it live. Use these values exactly.",
+  "file": "HUSH / Design Foundations",
+  "primitive": {
+    "set": "core/palette",
+    "token": {
+      "name": "palette.black",
+      "type": "color",
+      "value": "#000000"
+    }
+  },
+  "set": "appearance/high-contrast",
+  "theme": {
+    "group": "Appearance",
+    "name": "High Contrast",
+    "sets": [
+      "appearance/high-contrast",
+      "core/typography",
+      "components",
+      "core/palette",
+      "core/dimension"
+    ]
+  },
+  "tokens": [
+    {
+      "name": "color.bg.canvas",
+      "type": "color",
+      "value": "{palette.black}"
+    },
+    {
+      "name": "color.bg.surface",
+      "type": "color",
+      "value": "{palette.night.950}"
+    },
+    {
+      "name": "color.bg.muted",
+      "type": "color",
+      "value": "{palette.night.800}"
+    },
+    {
+      "name": "color.bg.sunken",
+      "type": "color",
+      "value": "{palette.black}"
+    },
+    {
+      "name": "color.bg.elevated",
+      "type": "color",
+      "value": "{palette.night.800}"
+    },
+    {
+      "name": "color.bg.inverse",
+      "type": "color",
+      "value": "{palette.white}"
+    },
+    {
+      "name": "color.bg.accent",
+      "type": "color",
+      "value": "{palette.moss.900}"
+    },
+    {
+      "name": "color.bg.accent-strong",
+      "type": "color",
+      "value": "{palette.honey.300}"
+    },
+    {
+      "name": "color.bg.warm",
+      "type": "color",
+      "value": "{palette.clay.900}"
+    },
+    {
+      "name": "color.bg.selected",
+      "type": "color",
+      "value": "{palette.night.600}"
+    },
+    {
+      "name": "color.text.primary",
+      "type": "color",
+      "value": "{palette.white}"
+    },
+    {
+      "name": "color.text.secondary",
+      "type": "color",
+      "value": "{palette.night.100}"
+    },
+    {
+      "name": "color.text.tertiary",
+      "type": "color",
+      "value": "{palette.night.200}"
+    },
+    {
+      "name": "color.text.inverse",
+      "type": "color",
+      "value": "{palette.black}"
+    },
+    {
+      "name": "color.text.accent",
+      "type": "color",
+      "value": "{palette.honey.200}"
+    },
+    {
+      "name": "color.text.warm",
+      "type": "color",
+      "value": "{palette.clay.200}"
+    },
+    {
+      "name": "color.text.on-action",
+      "type": "color",
+      "value": "{palette.black}"
+    },
+    {
+      "name": "color.text.disabled",
+      "type": "color",
+      "value": "{palette.night.300}"
+    },
+    {
+      "name": "color.border.subtle",
+      "type": "color",
+      "value": "{palette.night.300}"
+    },
+    {
+      "name": "color.border.default",
+      "type": "color",
+      "value": "{palette.night.200}"
+    },
+    {
+      "name": "color.border.strong",
+      "type": "color",
+      "value": "{palette.white}"
+    },
+    {
+      "name": "color.border.accent",
+      "type": "color",
+      "value": "{palette.honey.300}"
+    },
+    {
+      "name": "color.action.primary",
+      "type": "color",
+      "value": "{palette.honey.200}"
+    },
+    {
+      "name": "color.action.primary-hover",
+      "type": "color",
+      "value": "{palette.honey.100}"
+    },
+    {
+      "name": "color.action.primary-pressed",
+      "type": "color",
+      "value": "{palette.honey.300}"
+    },
+    {
+      "name": "color.action.secondary",
+      "type": "color",
+      "value": "{palette.black}"
+    },
+    {
+      "name": "color.action.secondary-hover",
+      "type": "color",
+      "value": "{palette.night.800}"
+    },
+    {
+      "name": "color.action.ghost-hover",
+      "type": "color",
+      "value": "{palette.night.800}"
+    },
+    {
+      "name": "color.action.disabled",
+      "type": "color",
+      "value": "{palette.night.700}"
+    },
+    {
+      "name": "color.action.destructive",
+      "type": "color",
+      "value": "{palette.clay.300}"
+    },
+    {
+      "name": "color.action.destructive-hover",
+      "type": "color",
+      "value": "{palette.clay.200}"
+    },
+    {
+      "name": "color.icon.primary",
+      "type": "color",
+      "value": "{palette.white}"
+    },
+    {
+      "name": "color.icon.secondary",
+      "type": "color",
+      "value": "{palette.night.200}"
+    },
+    {
+      "name": "color.icon.accent",
+      "type": "color",
+      "value": "{palette.honey.200}"
+    },
+    {
+      "name": "color.icon.inverse",
+      "type": "color",
+      "value": "{palette.black}"
+    },
+    {
+      "name": "color.reader.background",
+      "type": "color",
+      "value": "{palette.black}"
+    },
+    {
+      "name": "color.reader.text",
+      "type": "color",
+      "value": "{palette.night.100}"
+    },
+    {
+      "name": "color.reader.muted",
+      "type": "color",
+      "value": "{palette.night.200}"
+    },
+    {
+      "name": "color.reader.highlight",
+      "type": "color",
+      "value": "{palette.clay.900}"
+    },
+    {
+      "name": "color.reader.rule",
+      "type": "color",
+      "value": "{palette.night.300}"
+    },
+    {
+      "name": "color.reader.accent",
+      "type": "color",
+      "value": "{palette.clay.200}"
+    },
+    {
+      "name": "color.focus.ring",
+      "type": "color",
+      "value": "{palette.honey.300}"
+    },
+    {
+      "name": "color.feedback.success",
+      "type": "color",
+      "value": "{palette.moss.200}"
+    },
+    {
+      "name": "color.feedback.success-subtle",
+      "type": "color",
+      "value": "{palette.moss.900}"
+    },
+    {
+      "name": "color.feedback.warning",
+      "type": "color",
+      "value": "{palette.honey.300}"
+    },
+    {
+      "name": "color.feedback.warning-subtle",
+      "type": "color",
+      "value": "{palette.night.700}"
+    },
+    {
+      "name": "color.feedback.info",
+      "type": "color",
+      "value": "{palette.blue.100}"
+    },
+    {
+      "name": "color.feedback.info-subtle",
+      "type": "color",
+      "value": "{palette.night.700}"
+    },
+    {
+      "name": "color.feedback.error",
+      "type": "color",
+      "value": "{palette.clay.200}"
+    },
+    {
+      "name": "color.feedback.error-subtle",
+      "type": "color",
+      "value": "{palette.clay.900}"
+    },
+    {
+      "name": "color.accent.clay",
+      "type": "color",
+      "value": "{palette.clay.300}"
+    },
+    {
+      "name": "color.accent.clay-subtle",
+      "type": "color",
+      "value": "{palette.clay.900}"
+    },
+    {
+      "name": "color.accent.moss",
+      "type": "color",
+      "value": "{palette.moss.200}"
+    },
+    {
+      "name": "color.accent.moss-subtle",
+      "type": "color",
+      "value": "{palette.moss.900}"
+    },
+    {
+      "name": "color.accent.honey",
+      "type": "color",
+      "value": "{palette.honey.300}"
+    },
+    {
+      "name": "color.overlay.scrim",
+      "type": "color",
+      "value": "{palette.black}"
+    },
+    {
+      "name": "shadow.sm",
+      "type": "shadow",
+      "value": [
+        {
+          "offsetX": "0",
+          "offsetY": "1",
+          "blur": "3",
+          "spread": "0",
+          "color": "rgba(0,0,0,0.36)",
+          "inset": false
+        }
+      ]
+    },
+    {
+      "name": "shadow.md",
+      "type": "shadow",
+      "value": [
+        {
+          "offsetX": "0",
+          "offsetY": "8",
+          "blur": "24",
+          "spread": "0",
+          "color": "rgba(0,0,0,0.36)",
+          "inset": false
+        }
+      ]
+    },
+    {
+      "name": "shadow.lg",
+      "type": "shadow",
+      "value": [
+        {
+          "offsetX": "0",
+          "offsetY": "24",
+          "blur": "56",
+          "spread": "0",
+          "color": "rgba(0,0,0,0.44)",
+          "inset": false
+        }
+      ]
+    }
+  ],
+  "previewCard": {
+    "page": "06 · Themes",
+    "parent": "appearance-previews",
+    "name": "Appearance / High Contrast",
+    "basedOn": "Appearance / Night",
+    "badge": "High Contrast",
+    "caption": "True black, white & honey · text ≥ 7:1 (AAA)",
+    "image": "demo/reference/high-contrast-preview.png"
+  },
+  "lede": "One set of semantic tokens, four appearances. Paper for the day, Night for the dark, Sepia for the long read, High Contrast for low vision and harsh light. Density is a second, independent axis."
+}

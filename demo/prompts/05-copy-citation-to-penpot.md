@@ -1,0 +1,1 @@
+CopyCitationButton was built straight in code and doesn't exist in Penpot. Build it in the Penpot UI Kit as a proper component — same variants and states, our tokens, existing library parts — and link its Storybook stories to it.
