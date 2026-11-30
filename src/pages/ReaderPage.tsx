@@ -295,12 +295,6 @@ export function ReaderPage() {
           title={article.title}
           progress={shownProgress}
           timeLeft={finished ? "Finished" : `${minutesLeft} min left`}
-          bookmarked={articleState.bookmarked}
-          prefsOpen={prefsOpen}
-          onBookmark={() => toggleBookmark(id, articleState.bookmarked)}
-          onPreferences={() => setPrefsOpen((o) => !o)}
-          onHighlights={() => setDrawerOpen(true)}
-          onCollect={() => setCollectOpen(true)}
           backTo="/library"
           backLabel="Library"
         />

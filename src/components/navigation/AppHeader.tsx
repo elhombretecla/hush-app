@@ -6,7 +6,7 @@ import { IconButton } from "../actions/IconButton";
 import { Icon } from "../brand/Icon";
 import "./navigation.css";
 
-const NEXT_THEME: Record<Theme, Theme> = { paper: "night", night: "sepia", sepia: "paper" };
+const NEXT_THEME: Record<Theme, Theme> = { paper: "night", night: "sepia", sepia: "high-contrast", "high-contrast": "paper" };
 
 /** Penpot AppHeader — eyebrow · title · search trigger · theme · Save. */
 export function AppHeader({ title, eyebrow, onSave }: { title: string; eyebrow?: string; onSave: () => void }) {

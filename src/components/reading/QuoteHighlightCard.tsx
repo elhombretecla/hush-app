@@ -12,14 +12,14 @@ interface QuoteHighlightCardProps {
   author: string;
   initials: string;
   publication: string;
-  /** The reader's note. When present the card is Type = With note. */
+  /** The reader's note. When present the card is Penpot's Type = With note. */
   note?: string;
   onShare?: () => void;
   onMore?: () => void;
 }
 
 /**
- * QuoteHighlightCard — Type: Default · With note. Code-only: not in the Penpot UI Kit yet.
+ * Penpot QuoteHighlightCard — Type: Default · With note.
  * Quote mark + ContentTypeBadge · honey highlight rule + passage · optional note · AuthorMetadata source + share/more IconButtons.
  */
 export function QuoteHighlightCard({ quote, type, author, initials, publication, note, onShare, onMore }: QuoteHighlightCardProps) {

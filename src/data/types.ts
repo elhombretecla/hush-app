@@ -83,7 +83,7 @@ export interface ArticleState {
   archived: boolean;
 }
 
-export type Theme = "paper" | "night" | "sepia";
+export type Theme = "paper" | "night" | "sepia" | "high-contrast";
 export type Density = "comfortable" | "compact";
 export type ReadingFont = "Literata" | "Inter" | "Fraunces";
 export type LineSpacing = "Tight" | "Comfortable" | "Airy";

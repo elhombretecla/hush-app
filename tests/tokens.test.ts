@@ -18,6 +18,7 @@ describe("Penpot token transformation", () => {
     expect(out).toMatch(/:root, :root\[data-theme="paper"\] \{[^}]*--color-bg-canvas: var\(--palette-paper-50\);/);
     expect(out).toMatch(/:root\[data-theme="night"\] \{[^}]*--color-bg-canvas: var\(--palette-night-900\);/);
     expect(out).toMatch(/:root\[data-theme="sepia"\] \{[^}]*--color-bg-canvas: var\(--palette-sepia-100\);/);
+    expect(out).toMatch(/:root\[data-theme="high-contrast"\] \{[^}]*--color-bg-canvas: var\(--palette-black\);/);
   });
 
   it("expands composite tokens and adds px units", () => {

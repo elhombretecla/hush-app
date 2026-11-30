@@ -5,7 +5,7 @@ import "./actions.css";
 
 /**
  * CopyCitationButton: copies a formatted citation for a piece (or a passage from it) to the clipboard.
- * State: Default · Copied · Error. Code-only for now; there is no Penpot component yet.
+ * Penpot CopyCitationButton — Intent (Secondary · Ghost) × Size (Medium · Small) × State (Default · Copied · Error).
  */
 export type CopyCitationState = "default" | "copied" | "error";
 

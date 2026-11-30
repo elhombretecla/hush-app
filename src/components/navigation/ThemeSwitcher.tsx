@@ -2,11 +2,12 @@ import { useStore } from "../../app/store";
 import type { Theme } from "../../data/types";
 import "./navigation.css";
 
-/** Penpot ThemeSwitcher — three ThemeOption instances (Theme × Selected). Swatches use the primitive palette of each theme. */
+/** Penpot ThemeSwitcher — four ThemeOption instances (Theme × Selected). Swatches use the primitive palette of each theme. */
 const OPTIONS: { value: Theme; label: string }[] = [
   { value: "paper", label: "Paper" },
   { value: "night", label: "Night" },
   { value: "sepia", label: "Sepia" },
+  { value: "high-contrast", label: "High Contrast" },
 ];
 
 /** Penpot ThemeOption — Theme × Selected. Swatch colours use each theme's primitive palette. */

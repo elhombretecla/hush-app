@@ -162,6 +162,7 @@
 .theme-option__swatch--paper { background: var(--palette-paper-50); color: var(--palette-ink-950); }
 .theme-option__swatch--night { background: var(--palette-night-900); color: var(--palette-night-100); }
 .theme-option__swatch--sepia { background: var(--palette-sepia-100); color: var(--palette-sepia-900); }
+.theme-option__swatch--high-contrast { background: var(--palette-black); color: var(--palette-white); }
 .theme-option__label { font-family: var(--type-label-sm-font-family); font-size: var(--type-label-sm-font-size); font-weight: var(--type-label-sm-font-weight); color: var(--color-text-secondary); }
 .theme-option.is-selected .theme-option__label { color: var(--color-text-primary); }
 

@@ -40,7 +40,7 @@ const preview: Preview = {
   globalTypes: {
     theme: {
       description: "Penpot Appearance theme",
-      toolbar: { title: "Theme", icon: "paintbrush", items: ["paper", "night", "sepia"], dynamicTitle: true },
+      toolbar: { title: "Theme", icon: "paintbrush", items: ["paper", "night", "sepia", "high-contrast"], dynamicTitle: true },
     },
     density: {
       description: "Penpot Density theme",

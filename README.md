@@ -36,7 +36,7 @@ npm run storybook        # http://localhost:6006
 npm run build-storybook  # static catalogue in storybook-static/
 ```
 
-A catalogue of the components the app uses, organised like the Penpot library (*HUSH / UI Kit & Components*, pages 01–08) with Penpot's variant names. The toolbar switches Paper / Night / Sepia and Comfortable / Compact; hover, pressed and focus states are forced with `storybook-addon-pseudo-states`. Layout patterns render the real routes.
+A catalogue of the components the app uses, organised like the Penpot library (*HUSH / UI Kit & Components*, pages 01–08) with Penpot's variant names. The toolbar switches Paper / Night / Sepia / High Contrast and Comfortable / Compact; hover, pressed and focus states are forced with `storybook-addon-pseudo-states`. Layout patterns render the real routes.
 
 **Penpot sync** (first page in the sidebar) matches every Penpot component to its stories, using `src/stories/penpot-components.json`. To refresh it, run `scripts/penpot-export-components.js` through the Penpot MCP `execute_code` tool with the UI Kit open (read-only) and save the JSON there. `npm test` fails if a Penpot component has neither a story nor a documented reason in `src/stories/sync.ts`.
 
@@ -48,4 +48,4 @@ Tokens flow one way: **Penpot Foundations → JSON snapshot → `npm run tokens`
 2. Save the returned JSON as `src/styles/tokens/source/penpot-tokens.json`.
 3. Run `npm run tokens` to regenerate `src/styles/tokens/tokens.css`.
 
-Naming is deterministic (`color.action.primary` → `--color-action-primary`), aliases stay as `var()` references, and the Penpot themes become `data-theme="paper|night|sepia"` and `data-density="comfortable|compact"` on `<html>`. Step 1 is a manual export; there is no live sync.
+Naming is deterministic (`color.action.primary` → `--color-action-primary`), aliases stay as `var()` references, and the Penpot themes become `data-theme="paper|night|sepia|high-contrast"` and `data-density="comfortable|compact"` on `<html>`. Step 1 is a manual export; there is no live sync.

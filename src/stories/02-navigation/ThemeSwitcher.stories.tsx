@@ -17,9 +17,9 @@ export const Options: StoryObj = {
   parameters: penpot("ThemeOption"),
   render: () => (
     <Matrix
-      columns={["Paper", "Night", "Sepia"]}
+      columns={["Paper", "Night", "Sepia", "High Contrast"]}
       rows={["Selected", "Not selected"]}
-      render={(row, theme) => <ThemeOption theme={theme.toLowerCase() as "paper"} label={theme} selected={row === "Selected"} onSelect={noop} />}
+      render={(row, theme) => <ThemeOption theme={theme.toLowerCase().replace(" ", "-") as "paper"} label={theme} selected={row === "Selected"} onSelect={noop} />}
     />
   ),
 };

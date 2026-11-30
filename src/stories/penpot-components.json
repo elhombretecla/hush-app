@@ -45,6 +45,25 @@
           "boardId": "843924a2-43b6-804b-8008-f47b86ff6b8a"
         },
         {
+          "name": "CopyCitationButton",
+          "boardId": "aa5de946-7c29-802d-8009-0663e4144d1c",
+          "variants": {
+            "Intent": [
+              "Secondary",
+              "Ghost"
+            ],
+            "Size": [
+              "Medium",
+              "Small"
+            ],
+            "State": [
+              "Default",
+              "Copied",
+              "Error"
+            ]
+          }
+        },
+        {
           "name": "Icon / archive",
           "boardId": "843924a2-43b6-804b-8008-f47a7b5ebf6c"
         },
@@ -345,7 +364,8 @@
             "Theme": [
               "Paper",
               "Night",
-              "Sepia"
+              "Sepia",
+              "High Contrast"
             ],
             "Selected": [
               "True",
@@ -619,6 +639,16 @@
         {
           "name": "PullQuote",
           "boardId": "843924a2-43b6-804b-8008-f48494892f7a"
+        },
+        {
+          "name": "QuoteHighlightCard",
+          "boardId": "aa5de946-7c29-802d-8009-0668f03a154a",
+          "variants": {
+            "Type": [
+              "Default",
+              "With note"
+            ]
+          }
         },
         {
           "name": "ReaderFooter",

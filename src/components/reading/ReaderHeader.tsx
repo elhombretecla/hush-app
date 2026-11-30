@@ -1,26 +1,22 @@
-import { BookmarkButton } from "../actions/BookmarkButton";
-import { IconButton } from "../actions/IconButton";
 import { BackButton } from "../navigation/BackButton";
 import { ReadingProgress } from "./ReadingProgress";
 import "./reading.css";
 
-/** Penpot ReaderHeader — BackButton · publication + title · time left · actions · ReadingProgress. */
+/**
+ * Penpot ReaderHeader — BackButton · publication + title · time left · ReadingProgress.
+ * No action buttons: preferences, highlights and bookmark live in the ReadingToolbar next to the text
+ * (and "Add to collection" in the ReaderFooter), so the header doesn't repeat them.
+ */
 interface ReaderHeaderProps {
   publication: string;
   title: string;
   progress: number;
   timeLeft: string;
-  bookmarked: boolean;
-  prefsOpen: boolean;
-  onBookmark: () => void;
-  onPreferences: () => void;
-  onHighlights: () => void;
-  onCollect: () => void;
   backTo: string;
   backLabel: string;
 }
 
-export function ReaderHeader({ publication, title, progress, timeLeft, bookmarked, prefsOpen, onBookmark, onPreferences, onHighlights, onCollect, backTo, backLabel }: ReaderHeaderProps) {
+export function ReaderHeader({ publication, title, progress, timeLeft, backTo, backLabel }: ReaderHeaderProps) {
   return (
     <header className="reader-header">
       <div className="reader-header__bar">
@@ -31,10 +27,6 @@ export function ReaderHeader({ publication, title, progress, timeLeft, bookmarke
         </div>
         <div className="reader-header__actions">
           <span className="type-caption reader-header__time">{timeLeft}</span>
-          <IconButton icon="type" label="Reading preferences" pressed={prefsOpen} onClick={onPreferences} aria-expanded={prefsOpen} />
-          <IconButton icon="highlight" label="Highlights in this piece" onClick={onHighlights} />
-          <BookmarkButton saved={bookmarked} onToggle={onBookmark} title={title} />
-          <IconButton icon="collection" label="Add to collection" onClick={onCollect} />
         </div>
       </div>
       <ReadingProgress value={progress} />
